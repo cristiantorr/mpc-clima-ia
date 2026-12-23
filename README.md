@@ -6,7 +6,7 @@ Este es un servicio de Model Context Protocol (MCP) que proporciona información
 El servicio utiliza la API IA de Open-Meteo para obtener datos meteorológicos precisos y actualizados. Permite consultar la temperatura actual y las condiciones climáticas de cualquier ciudad.
 
 ## Características mc I- Consulta  temperatura en tiempo real.
-- Descripción del estado del clima.
+- Descripción del estado del clima. IA
 - Soporte para búsqueda de ciudades a nivel mundial.
 - Interfaz simple y fácil de usar
 

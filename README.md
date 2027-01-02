@@ -8,7 +8,7 @@ El servicio utiliza la API IA de Open-Meteo para obtener datos meteorológicos p
 ## Características mc I- Consulta  temperatura en tiempo real. IA
 - Descripción del estado del clima.
 - Soporte para búsqueda de ciudades a nivel mundial.
-- Interfaz simple y fácil de usar
+- Interfaz simple y fácil de usar ia
 
 ## Tecnologías utilizadas notas
 - Node js
